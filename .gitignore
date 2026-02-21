@@ -1,0 +1,47 @@
+# Internal docs (not published)
+docs/
+
+# Internal development workspace (not published)
+.dev/
+
+# Temporary work files
+tmp/
+
+# Complior project data
+.complior/
+
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# TypeScript / Node
+node_modules/
+dist/
+.tsbuildinfo
+*.tgz
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / Coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Build artifacts
+*.wasm
+*.node
